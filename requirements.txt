@@ -1,0 +1,10 @@
+# Day 1-2
+docling
+qdrant-client
+ollama
+python-dotenv
+
+# Added later in Project 1 (install when we get there)
+# langchain
+# ragas
+# streamlit
